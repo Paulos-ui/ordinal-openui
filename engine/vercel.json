@@ -1,0 +1,25 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "",
+  "outputDirectory": "app/static",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ordinal-production-c44e3ceb.up.railway.app/api/:path*"
+    },
+    {
+      "source": "/assets/:file",
+      "destination": "/:file"
+    },
+    {
+      "source": "/benchmark",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/index.html"
+    }
+  ]
+}
