@@ -8,6 +8,8 @@
 
 **Repo:** https://github.com/Paulos-ui/ordinal-openui
 
+**Live:** https://ordinal-openui.vercel.app
+
 ## Demo video (about 60 seconds)
 
 1. (0–8 s) Front page. "Chat gives you a paragraph. Ordinal gives you the page." Type a before/after question in the bar and send it. The question burns away.
@@ -26,4 +28,6 @@
 > Graph over 303 articles, screens in @openuidev OpenUI. Every source and quote is checked.
 >
 > #BurnTheChat
-> [repo link] [video]
+> https://ordinal-openui.vercel.app
+> https://github.com/Paulos-ui/ordinal-openui
+> [video]

@@ -1,5 +1,7 @@
 # Ordinal: ask the news, get the page
 
+**Live:** [ordinal-openui.vercel.app](https://ordinal-openui.vercel.app)
+
 Ask a question across 303 news articles. Ordinal walks a temporal knowledge graph to find the articles, then answers with a screen made for that question, written by the model in [OpenUI](https://www.openui.com) Lang and drawn as it streams.
 
 - **"Who reported it first?"** gets a dated rail of articles, numbered by the day they were published.
