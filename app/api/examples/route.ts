@@ -2,7 +2,7 @@
 
 const ENGINE = (process.env.ORDINAL_ENGINE_URL ?? "https://ordinal-production-c44e3ceb.up.railway.app").replace(/\/$/, "");
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export async function GET(): Promise<Response> {
   try {
